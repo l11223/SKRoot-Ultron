@@ -1,0 +1,25 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dylib
+patch_kernel_sk
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
